@@ -1,4 +1,4 @@
-name: Refresh list of officials
+name: Refresh lists of officials
 
 on:
   schedule:
@@ -16,11 +16,13 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - run: node scripts/update-legislators.mjs
-      - name: Commit the list if it changed
+      - run: npm ci
+      - run: npm run update-officials
+      - name: Commit the lists if they changed
         run: |
-          git diff --quiet -- data && exit 0
+          git add data
+          git diff --cached --quiet && exit 0
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit -m 'Refresh list of officials' -- data
+          git commit -m 'Refresh lists of officials'
           git push

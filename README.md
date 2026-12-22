@@ -16,15 +16,16 @@ Then open http://localhost:8000.
 
 Vercel deploys every push to `main`. There is no build step.
 
-`.github/workflows/refresh-officials.yml` checks the list of members of Congress every day and commits it to `main` when it changes. GitHub pauses scheduled runs after 60 days without repository activity. If that happens, turn the workflow back on in the **Actions** tab.
+`.github/workflows/refresh-officials.yml` checks the lists of members of Congress and state legislators every day and commits them to `main` when they change. GitHub pauses scheduled runs after 60 days without repository activity. If that happens, turn the workflow back on in the **Actions** tab.
 
-To refresh the list by hand, run `node scripts/update-legislators.mjs`.
+To refresh the lists by hand, run `npm ci && npm run update-officials`.
 
 ## Keep it accurate
 
-Bill status and wording are in `index.html`, and the letter and phone script are in `app.js`. When a bill changes, update both, along with the "last reviewed" date in the footer.
+Bill status and wording are in `index.html`, and the messages and phone script are in `app.js`. When a bill changes, update both, along with the "last reviewed" date in the footer.
 
 ## Credits
 
-- Officeholder data: [unitedstates/congress-legislators](https://github.com/unitedstates/congress-legislators), public domain
+- Members of Congress: [unitedstates/congress-legislators](https://github.com/unitedstates/congress-legislators), public domain
+- State legislators and contact forms: [openstates/people](https://github.com/openstates/people), public domain (CC0)
 - Typeface: Schibsted Grotesk, SIL Open Font License (`fonts/OFL.txt`)

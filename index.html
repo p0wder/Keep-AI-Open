@@ -32,7 +32,7 @@
     <h1>Tell Congress to keep AI open</h1>
     <p class="lead">Anyone can download an open model, run it on their own computer and build a business on it. Two House proposals would require ID checks for some open models and put heavy legal liability on the largest developers.</p>
     <form id="start">
-      <label for="hero-state">Choose your state to find your senators and representative</label>
+      <label for="hero-state">Choose your state to message your officials</label>
       <div class="row">
         <select id="hero-state" required><option value="">Your state or territory</option></select>
         <button class="btn hot" type="submit">Find my officials</button>
@@ -181,23 +181,17 @@
 
 <section class="band act" id="act">
   <h2>Contact your officials</h2>
-  <p class="intro">Congressional offices take messages through their own web forms, so we write the letter and you paste it in. What you type stays in your browser.</p>
-  <noscript><p class="notice">This tool needs JavaScript. You can also reach any office through the Capitol switchboard at 202-224-3121.</p></noscript>
+  <p class="intro">The messages are already written. Email your state legislators from your own account in one tap, then send the same message to Congress through each office's contact form. What you type here stays in your browser until you send it.</p>
+  <noscript><p class="notice">This tool needs JavaScript. You can also reach any office in Congress through the Capitol switchboard at 202-224-3121.</p></noscript>
 
   <div class="tool">
     <div class="pick">
-      <h3>1. Choose who to contact</h3>
-      <div class="row">
-        <div class="field"><label for="state">State or territory</label><select id="state"><option value="">Choose one</option></select></div>
-        <div class="field" id="district-field" hidden><label for="district">House district</label><select id="district"></select></div>
-      </div>
-      <p class="hint" id="district-hint" hidden>Not sure of your district? <a href="https://www.house.gov/representatives/find-your-representative" target="_blank" rel="noopener">Look it up by ZIP code on house.gov</a>.</p>
-      <p class="notice" id="term-note" hidden></p>
-      <div id="officials" aria-live="polite"><p class="empty">Choose your state to see your two senators and your representative.</p></div>
-    </div>
+      <h3>1. Find your officials</h3>
+      <div class="field"><label for="state">State or territory</label><select id="state"><option value="">Choose one</option></select></div>
+      <div id="districts"></div>
+      <p class="hint" id="district-hint" hidden>Don't know your districts? <a href="https://openstates.org/find_your_legislator" target="_blank" rel="noopener">Look them up by address on Open States</a>.</p>
 
-    <div class="write">
-      <h3>2. Make it yours</h3>
+      <h3>2. Make it yours <small>(optional)</small></h3>
       <div class="row">
         <div class="field"><label for="name">Your name</label><input id="name" autocomplete="name"></div>
         <div class="field"><label for="city">City and ZIP code</label><input id="city" autocomplete="off"></div>
@@ -210,27 +204,34 @@
           <option value="dev">A software developer</option>
           <option value="research">A researcher, teacher or student</option>
         </select></div>
-      <div class="field"><label for="why">Why this matters to you, in a sentence or two (staff notice personal reasons)</label><textarea id="why" rows="3"></textarea></div>
+      <div class="field"><label for="why">Why this matters to you, in a sentence or two</label><textarea id="why" rows="3"></textarea></div>
+    </div>
 
+    <div class="write">
       <h3>3. Send it</h3>
-      <div class="tabs" role="group" aria-label="Message type">
-        <button type="button" id="tab-letter" aria-pressed="true">Letter</button>
-        <button type="button" id="tab-call" aria-pressed="false">Phone script</button>
-      </div>
-      <label class="sr" for="message">Your message</label>
-      <textarea id="message" rows="19"></textarea>
-      <p class="hint" id="edited" hidden>You've edited this text, so it no longer updates from the fields above. <button type="button" class="link" id="reset">Start over</button></p>
-      <div class="row send">
-        <a class="btn hot" id="go" target="_blank" rel="noopener" hidden></a>
-        <button type="button" class="btn line" id="copy">Copy text</button>
-      </div>
+      <p class="empty" id="empty">Choose your state to see who represents you.</p>
+      <div id="send" hidden aria-live="polite"></div>
       <p class="hint" id="result" role="status"></p>
+      <details id="preview">
+        <summary>Read or edit the message</summary>
+        <div class="tabs" role="group" aria-label="Message">
+          <button type="button" data-tab="state" aria-pressed="false">Email to state</button>
+          <button type="button" data-tab="congress" aria-pressed="true">Letter to Congress</button>
+          <button type="button" data-tab="call" aria-pressed="false">Phone script</button>
+        </div>
+        <label class="sr" for="message">Your message</label>
+        <textarea id="message" rows="18"></textarea>
+        <p class="hint" id="greeting-note">Each official's name goes into the greeting when you send.</p>
+        <p class="hint" id="edited" hidden>You've edited this message, so it no longer updates from your details. <button type="button" class="link" id="reset">Start over</button></p>
+        <button type="button" class="btn line" id="copy">Copy text</button>
+      </details>
+      <p class="notice" id="term-note" hidden></p>
     </div>
   </div>
 
   <div class="more">
-    <div><h3>State officials</h3><p>States are writing AI laws too. Select "State or local official" above to change the letter, then find yours.</p>
-      <p><a href="https://www.usa.gov/state-governor" target="_blank" rel="noopener">Your governor</a><br><a href="https://www.congress.gov/state-legislature-websites" target="_blank" rel="noopener">Your state legislature</a></p></div>
+    <div><h3>Your governor</h3><p>Governors sign or veto state AI laws. The email to state legislators works here too.</p>
+      <p><a href="https://www.usa.gov/state-governor" target="_blank" rel="noopener">Find your governor</a></p></div>
     <div><h3>Local officials</h3><p>Mayors and council members can pass resolutions and raise an issue with your members of Congress.</p>
       <p><a href="https://www.usa.gov/local-governments" target="_blank" rel="noopener">City, county and town offices</a></p></div>
     <div><h3>The White House</h3><p>The president signs or vetoes what Congress passes.</p>
@@ -245,8 +246,9 @@
     <details><summary>What is an open model?</summary><p>It's an AI model whose trained weights are published so anyone can download, run and adapt it. Some are fully open source, including code and training data. Many are "open-weight," which means the model is available but the training data isn't.</p></details>
     <details><summary>Do the bills apply to a model already on my computer?</summary><p>TRACE regulates platforms when someone uploads or downloads a covered model. It doesn't require you to register files you already have. The SAFE AI Act draft doesn't target people running small models at home.</p></details>
     <details><summary>Does contacting an office make a difference?</summary><p>Offices track what constituents say about pending bills. A short, polite message that names the bill, gives your city and explains your own reason is the most useful kind. Contact only the officials who represent you.</p></details>
+    <details><summary>Why can't I email Congress directly?</summary><p>Almost no member of Congress publishes an email address. Offices take messages through web forms, which check that you live in their state or district. The button copies your letter and opens the right form, so you paste it in and add your address.</p></details>
     <details><summary>Are you against all AI rules?</summary><p>We're against rules that penalize publishing, downloading or running open models. Laws against fraud, hacking and other harmful acts already apply to people who misuse AI, and they should be enforced.</p></details>
-    <details><summary>Where does this information come from?</summary><p>Bill descriptions come from the <a href="https://www.govinfo.gov/content/pkg/BILLS-119hr11301ih/html/BILLS-119hr11301ih.htm">TRACE Act text</a>, the <a href="https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf">SAFE AI Act draft</a>, its <a href="https://sarajacobs.house.gov/news/press-releases/reps-sara-jacobs-celeste-maloy-don-beyer-release-discussion-draft-text-of-bold-bipartisan-ai-safety-legislation">sponsors' announcement</a> and a <a href="https://www.insideprivacy.com/artificial-intelligence/bipartisan-house-lawmakers-release-discussion-draft-of-the-safe-ai-act/">law firm's summary of the draft</a>, including its liability and penalty sections. Contact details come from the public-domain <a href="https://github.com/unitedstates/congress-legislators">congress-legislators</a> project.</p></details>
+    <details><summary>Where does this information come from?</summary><p>Bill descriptions come from the <a href="https://www.govinfo.gov/content/pkg/BILLS-119hr11301ih/html/BILLS-119hr11301ih.htm">TRACE Act text</a>, the <a href="https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf">SAFE AI Act draft</a>, its <a href="https://sarajacobs.house.gov/news/press-releases/reps-sara-jacobs-celeste-maloy-don-beyer-release-discussion-draft-text-of-bold-bipartisan-ai-safety-legislation">sponsors' announcement</a> and a <a href="https://www.insideprivacy.com/artificial-intelligence/bipartisan-house-lawmakers-release-discussion-draft-of-the-safe-ai-act/">law firm's summary of the draft</a>, including its liability and penalty sections. Contact details come from two public-domain projects, <a href="https://github.com/unitedstates/congress-legislators">congress-legislators</a> and <a href="https://github.com/openstates/people">Open States</a>.</p></details>
   </div>
 </section>
 </main>

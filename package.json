@@ -1,0 +1,10 @@
+{
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "update-officials": "node scripts/update-officials.mjs"
+  },
+  "devDependencies": {
+    "yaml": "^2.9.1"
+  }
+}
