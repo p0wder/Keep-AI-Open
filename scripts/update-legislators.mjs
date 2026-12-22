@@ -1,6 +1,6 @@
 // Rebuilds data/legislators.json from the public-domain congress-legislators dataset.
 // Usage: node scripts/update-legislators.mjs
-import { writeFile } from 'node:fs/promises';
+import { readFile, writeFile } from 'node:fs/promises';
 
 const SOURCE =
   'https://raw.githubusercontent.com/unitedstates/congress-legislators/gh-pages/legislators-current.json';
@@ -42,8 +42,11 @@ const members = people
 if (members.length < 480) throw new Error(`Only ${members.length} members found; keeping the old file.`);
 
 const rows = members.map((member) => JSON.stringify(member)).join(',\n');
-await writeFile(
-  new URL('../data/legislators.json', import.meta.url),
-  `{"updated":"${today}","members":[\n${rows}\n]}\n`,
-);
+const file = new URL('../data/legislators.json', import.meta.url);
+const current = await readFile(file, 'utf8').catch(() => '');
+if (current.includes(`"members":[\n${rows}\n]`)) {
+  console.log('No changes.');
+  process.exit(0);
+}
+await writeFile(file, `{"updated":"${today}","members":[\n${rows}\n]}\n`);
 console.log(`Wrote ${members.length} members.`);

@@ -14,12 +14,11 @@ Then open http://localhost:8000.
 
 ## Publish it
 
-1. In the repository's **Settings > Pages**, set **Source** to **GitHub Actions**.
-2. Push to `main`.
+Vercel deploys every push to `main`. There is no build step.
 
-`.github/workflows/pages.yml` publishes the site and republishes it daily with a fresh list of members of Congress. GitHub pauses scheduled runs after 60 days without repository activity. If that happens, turn the workflow back on in the **Actions** tab.
+`.github/workflows/refresh-officials.yml` checks the list of members of Congress every day and commits it to `main` when it changes. GitHub pauses scheduled runs after 60 days without repository activity. If that happens, turn the workflow back on in the **Actions** tab.
 
-To refresh the committed copy of the list, run `node scripts/update-legislators.mjs`.
+To refresh the list by hand, run `node scripts/update-legislators.mjs`.
 
 ## Keep it accurate
 

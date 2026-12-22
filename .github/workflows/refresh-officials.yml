@@ -1,0 +1,26 @@
+name: Refresh list of officials
+
+on:
+  schedule:
+    - cron: '20 9 * * *' # Daily
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/update-legislators.mjs
+      - name: Commit the list if it changed
+        run: |
+          git diff --quiet -- data && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh list of officials' -- data
+          git push
