@@ -1,4 +1,4 @@
-{"updated":"2026-12-22","members":[
+{"updated":"2026-12-23","members":[
 {"name":"Bryan Hughes","last":"Hughes","title":"Senator","chamber":"upper","district":"1","party":"Republican","email":"bryan.hughes@senate.texas.gov"},
 {"name":"Bob Hall","last":"Hall","title":"Senator","chamber":"upper","district":"2","party":"Republican","email":"bob.hall@senate.texas.gov"},
 {"name":"Brent Money","last":"Money","title":"Representative","chamber":"lower","district":"2","party":"Republican","email":"brent.money@house.texas.gov"},
@@ -40,6 +40,7 @@
 {"name":"Terry Wilson","last":"Wilson","title":"Representative","chamber":"lower","district":"20","party":"Republican","email":"terry.wilson@house.texas.gov"},
 {"name":"Dade Phelan","last":"Phelan","title":"Representative","chamber":"lower","district":"21","party":"Republican","email":"dade.phelan@house.texas.gov"},
 {"name":"Judith Zaffirini","last":"Zaffirini","title":"Senator","chamber":"upper","district":"21","party":"Democratic","email":"judith.zaffirini@senate.texas.gov"},
+{"name":"David Cook","last":"Cook","title":"Senator","chamber":"upper","district":"22","party":"Republican","email":"david.cook@senate.texas.gov"},
 {"name":"Christian Manuel","last":"Manuel","title":"Representative","chamber":"lower","district":"22","party":"Democratic","email":"christian.manuel@house.texas.gov"},
 {"name":"Terri Leo-Wilson","last":"Leo-Wilson","title":"Representative","chamber":"lower","district":"23","party":"Republican","email":"terri.leo-wilson@house.texas.gov"},
 {"name":"Royce West","last":"West","title":"Senator","chamber":"upper","district":"23","party":"Democratic","email":"royce.west@senate.texas.gov"},
@@ -114,7 +115,7 @@
 {"name":"Carl Tepper","last":"Tepper","title":"Representative","chamber":"lower","district":"84","party":"Republican","email":"carl.tepper@house.texas.gov"},
 {"name":"Stan Kitzman","last":"Kitzman","title":"Representative","chamber":"lower","district":"85","party":"Republican","email":"stan.kitzman@house.texas.gov"},
 {"name":"John Smithee","last":"Smithee","title":"Representative","chamber":"lower","district":"86","party":"Republican","email":"john.smithee@house.texas.gov"},
-{"name":"Caroline Dunmoyer","last":"Dunmoyer","title":"Representative","chamber":"lower","district":"87","party":"Republican","email":"caroline.fairly@house.texas.gov"},
+{"name":"Caroline Fairly","last":"Fairly","title":"Representative","chamber":"lower","district":"87","party":"Republican","email":"caroline.fairly@house.texas.gov"},
 {"name":"Ken King","last":"King","title":"Representative","chamber":"lower","district":"88","party":"Republican","email":"ken.king@house.texas.gov"},
 {"name":"Candy Noble","last":"Noble","title":"Representative","chamber":"lower","district":"89","party":"Republican","email":"candy.noble@house.texas.gov"},
 {"name":"Ramon Romero","last":"Romero","title":"Representative","chamber":"lower","district":"90","party":"Democratic","email":"ramon.romero@house.texas.gov"},
@@ -122,9 +123,7 @@
 {"name":"Salman Bhojani","last":"Bhojani","title":"Representative","chamber":"lower","district":"92","party":"Democratic","email":"salman.bhojani@house.texas.gov"},
 {"name":"Tony Tinderholt","last":"Tinderholt","title":"Representative","chamber":"lower","district":"94","party":"Republican","email":"tony.tinderholt@house.texas.gov"},
 {"name":"Nicole Collier","last":"Collier","title":"Representative","chamber":"lower","district":"95","party":"Democratic","email":"nicole.collier@house.texas.gov"},
-{"name":"David Cook","last":"Cook","title":"Representative","chamber":"lower","district":"96","party":"Republican","email":"david.cook@house.texas.gov"},
 {"name":"John McQueeney","last":"McQueeney","title":"Representative","chamber":"lower","district":"97","party":"Republican","email":"john.mcqueeney@house.texas.gov"},
-{"name":"Giovanni Capriglione","last":"Capriglione","title":"Representative","chamber":"lower","district":"98","party":"Republican","email":"giovanni.capriglione@house.texas.gov"},
 {"name":"Charlie Geren","last":"Geren","title":"Representative","chamber":"lower","district":"99","party":"Republican","email":"charlie.geren@house.texas.gov"},
 {"name":"Venton Jones","last":"Jones","title":"Representative","chamber":"lower","district":"100","party":"Democratic","email":"venton.jones@house.texas.gov"},
 {"name":"Chris Turner","last":"Turner","title":"Representative","chamber":"lower","district":"101","party":"Democratic","email":"chris.turner@house.texas.gov"},

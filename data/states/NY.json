@@ -1,4 +1,4 @@
-{"updated":"2026-12-22","members":[
+{"updated":"2026-12-23","members":[
 {"name":"Tony Palumbo","last":"Palumbo","title":"Senator","chamber":"upper","district":"1","party":"Republican","email":"palumbo@nysenate.gov"},
 {"name":"Tommy John Schiavoni","last":"Schiavoni","title":"Assembly Member","chamber":"lower","district":"1","party":"Democratic/Working Families","email":"schiavonitj@nyassembly.gov"},
 {"name":"Jodi Giglio","last":"Giglio","title":"Assembly Member","chamber":"lower","district":"2","party":"Republican/Conservative","email":"giglioj2@nyassembly.gov"},
@@ -67,7 +67,6 @@
 {"name":"Nathalia Fernández","last":"Fernández","title":"Senator","chamber":"upper","district":"34","party":"Democratic","email":"fernandez@nysenate.gov"},
 {"name":"Jessica González-Rojas","last":"González-Rojas","title":"Assembly Member","chamber":"lower","district":"34","party":"Democratic/Working Families","email":"gonzalezrojasj@nyassembly.gov"},
 {"name":"Larinda Hooks","last":"Hooks","title":"Assembly Member","chamber":"lower","district":"35","party":"Democratic/Working Families","email":"hooksl@nyassembly.gov"},
-{"name":"Andrea Stewart-Cousins","last":"Stewart-Cousins","title":"Senator","chamber":"upper","district":"35","party":"Democratic/Working Families","email":"scousins@nysenate.gov"},
 {"name":"Jamaal Bailey","last":"Bailey","title":"Senator","chamber":"upper","district":"36","party":"Democratic/Working Families","email":"senatorjbailey@nysenate.gov"},
 {"name":"Diana Moreno","last":"Moreno","title":"Assembly Member","chamber":"lower","district":"36","party":"Democratic/Working Families","email":"morenod@nyassembly.gov"},
 {"name":"Shelley Mayer","last":"Mayer","title":"Senator","chamber":"upper","district":"37","party":"Democratic/Working Families","email":"smayer@nysenate.gov"},
@@ -150,7 +149,7 @@
 {"name":"Karines Reyes","last":"Reyes","title":"Assembly Member","chamber":"lower","district":"87","party":"Democratic","email":"reyesk@nyassembly.gov"},
 {"name":"Amy Paulin","last":"Paulin","title":"Assembly Member","chamber":"lower","district":"88","party":"Democratic","email":"paulina@nyassembly.gov"},
 {"name":"Gary Pretlow","last":"Pretlow","title":"Assembly Member","chamber":"lower","district":"89","party":"Democratic","email":"pretloj@nyassembly.gov"},
-{"name":"Nader Sayegh","last":"Sayegh","title":"Assembly Member","chamber":"lower","district":"90","party":"Democratic","email":"sayeghn@nyassembly.gov"},
+{"name":"Frank Jereis","last":"Jereis","title":"Assembly Member","chamber":"lower","district":"90","party":"Democratic","email":"jereisf@nyassembly.gov"},
 {"name":"Steve Otis","last":"Otis","title":"Assembly Member","chamber":"lower","district":"91","party":"Democratic","email":"otiss@nyassembly.gov"},
 {"name":"MaryJane Shimsky","last":"Shimsky","title":"Assembly Member","chamber":"lower","district":"92","party":"Democratic/Working Families","email":"shimskym@nyassembly.gov"},
 {"name":"Chris Burdick","last":"Burdick","title":"Assembly Member","chamber":"lower","district":"93","party":"Democratic/Independence/Working Families","email":"burdickc@nyassembly.gov"},

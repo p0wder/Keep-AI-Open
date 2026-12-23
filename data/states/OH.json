@@ -1,4 +1,4 @@
-{"updated":"2026-12-22","members":[
+{"updated":"2026-12-23","members":[
 {"name":"Dontavius Jarrells","last":"Jarrells","title":"Representative","chamber":"lower","district":"1","party":"Democratic","email":"rep01@ohiohouse.gov"},
 {"name":"Rob McColley","last":"McColley","title":"Senator","chamber":"upper","district":"1","party":"Republican","email":"sd01@ohiosenate.gov"},
 {"name":"Theresa Gavarone","last":"Gavarone","title":"Senator","chamber":"upper","district":"2","party":"Republican","email":"sd02@ohiosenate.gov"},
@@ -119,6 +119,7 @@
 {"name":"Tracy Richardson","last":"Richardson","title":"Representative","chamber":"lower","district":"86","party":"Republican","email":"rep86@ohiohouse.gov"},
 {"name":"Riordan McClain","last":"McClain","title":"Representative","chamber":"lower","district":"87","party":"Republican","email":"rep87@ohiohouse.gov"},
 {"name":"Gary Click","last":"Click","title":"Representative","chamber":"lower","district":"88","party":"Republican","email":"rep88@ohiohouse.gov"},
+{"name":"Caleb Stidham","last":"Stidham","title":"Representative","chamber":"lower","district":"89","party":"Republican","email":"rep89@ohiohouse.gov"},
 {"name":"Justin Pizzulli","last":"Pizzulli","title":"Representative","chamber":"lower","district":"90","party":"Republican","email":"rep90@ohiohouse.gov"},
 {"name":"Bob Peterson","last":"Peterson","title":"Representative","chamber":"lower","district":"91","party":"Republican","email":"rep91@ohiohouse.gov"},
 {"name":"Mark Johnson","last":"Johnson","title":"Representative","chamber":"lower","district":"92","party":"Republican","email":"rep92@ohiohouse.gov"},
