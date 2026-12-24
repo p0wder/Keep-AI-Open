@@ -1,4 +1,4 @@
-{"updated":"2026-12-22","members":[
+{"updated":"2026-12-24","members":[
 {"name":"Mike Cameron","last":"Cameron","title":"Representative","chamber":"lower","district":"1","party":"Republican","email":"mike.cameron@house.ga.gov"},
 {"name":"Ben Watson","last":"Watson","title":"Senator","chamber":"upper","district":"1","party":"Republican","email":"ben.watson@senate.ga.gov"},
 {"name":"Derek Mallow","last":"Mallow","title":"Senator","chamber":"upper","district":"2","party":"Democratic","email":"derek.mallow@senate.ga.gov"},
@@ -22,6 +22,7 @@
 {"name":"Rick Jasperse","last":"Jasperse","title":"Representative","chamber":"lower","district":"11","party":"Republican","email":"rick.jasperse@house.ga.gov"},
 {"name":"Sam Watson","last":"Watson","title":"Senator","chamber":"upper","district":"11","party":"Republican","email":"sam.watson@senate.ga.gov"},
 {"name":"Eddie Lumsden","last":"Lumsden","title":"Representative","chamber":"lower","district":"12","party":"Republican","email":"eddie.lumsden@house.ga.gov"},
+{"name":"Freddie Sims","last":"Sims","title":"Senator","chamber":"upper","district":"12","party":"Democratic","email":"freddie.sims@senate.ga.gov"},
 {"name":"Katie Dempsey","last":"Dempsey","title":"Representative","chamber":"lower","district":"13","party":"Republican","email":"katie.dempsey@house.ga.gov"},
 {"name":"Carden Summers","last":"Summers","title":"Senator","chamber":"upper","district":"13","party":"Republican","email":"carden.summers@senate.ga.gov"},
 {"name":"Josh McLaurin","last":"McLaurin","title":"Senator","chamber":"upper","district":"14","party":"Democratic","email":"josh.mclaurin@senate.ga.gov"},

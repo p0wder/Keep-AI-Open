@@ -1,4 +1,4 @@
-{"updated":"2026-12-22","members":[
+{"updated":"2026-12-24","members":[
 {"name":"Bubba Carpenter","last":"Carpenter","title":"Representative","chamber":"lower","district":"1","party":"Republican","email":"lcarpenter@house.ms.gov"},
 {"name":"Michael McLendon","last":"McLendon","title":"Senator","chamber":"upper","district":"1","party":"Republican","email":"mmclendon@senate.ms.gov"},
 {"name":"Theresa Gillespie Isom","last":"Gillespie Isom","title":"Senator","chamber":"upper","district":"2","party":"Democratic","email":"tgillespie-isom@senate.ms.gov"},
@@ -53,7 +53,7 @@
 {"name":"Otha Williams","last":"Williams","title":"Representative","chamber":"lower","district":"26","party":"Democratic","email":"owilliams@house.ms.gov"},
 {"name":"Hillman Frazier","last":"Frazier","title":"Senator","chamber":"upper","district":"27","party":"Democratic","email":"hfrazier@senate.ms.gov"},
 {"name":"Kenji Holloway","last":"Holloway","title":"Representative","chamber":"lower","district":"27","party":"Democratic","email":"holloway@house.ms.gov"},
-{"name":"Doc Harris","last":"Harris","title":"Representative","chamber":"lower","district":"28","party":"Republican","email":"wharris@house.ms.gov"},
+{"name":"Doc Harris","last":"Harris","title":"Representative","chamber":"lower","district":"28","party":"Republican","email":"dharris@house.ms.gov"},
 {"name":"Sollie Norwood","last":"Norwood","title":"Senator","chamber":"upper","district":"28","party":"Democratic","email":"snorwood@senate.ms.gov"},
 {"name":"David Blount","last":"Blount","title":"Senator","chamber":"upper","district":"29","party":"Democratic","email":"dblount@senate.ms.gov"},
 {"name":"Robert Sanders","last":"Sanders","title":"Representative","chamber":"lower","district":"29","party":"Democratic","email":"rsanders@house.ms.gov"},
